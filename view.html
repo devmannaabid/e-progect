@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Watch - Product Page</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        .product-image-main {
+            max-width: 100%;
+            height: 500px;
+            border: 1px solid #eee;
+            border-radius: 5px;
+        }
+        .thumbnail-image {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+        .thumbnail-image.active {
+            border-color: #f68b1e;
+        }
+        
+        .original-price {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 16px;
+        }
+        .discount-badge {
+            background-color: #f68b1e;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 14px;
+            margin-left: 10px;
+        }
+        .delivery-option {
+            border: 1px solid #eee;
+            border-radius: 5px;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        .seller-rating {
+            font-weight: bold;
+        }
+        .quantity-selector {
+            width: 120px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-4">
+        <div class="row">
+            <!-- Product Images -->
+            <div class="col-md-5">
+                <div class="mb-3">
+                    <img src="img/Smart Watch.jpg" 
+                         alt="iPhone 15 Pro Case" class="product-image-main img-fluid ">
+                </div>
+                <div class="d-flex">
+                    <img src="img/Smart Watch.jpg" 
+                         alt="Thumbnail 1" class="thumbnail-image active">
+                    <img src="img/Smart Watch2.jfif" 
+                         alt="Thumbnail 2" class="thumbnail-image">
+                    <img src="img/Smart Watch3.jfif" 
+                         alt="Thumbnail 3" class="thumbnail-image">
+                    <img src="img/Smart Watch.jpg" 
+                         alt="Thumbnail 4" class="thumbnail-image">
+                </div>
+            </div>
+            
+            <!-- Product Details -->
+            <div class="col-md-7">
+                <h1>Smart Watch</h1>
+
+                <!-- Ratings -->
+                <div class="mb-3">
+                    <div class="d-flex align-items-center">
+                        <div class="me-2 text-warning">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+                        <span class="text-muted">(256)</span>
+                    </div>
+                </div>
+                
+                <!-- Brand -->
+                <div class="mb-3">
+                    <span class="text-muted">Brand: </span>
+                    <a href="#" class="text-decoration-none">Apple Brand</a>
+                    <span class="mx-2">|</span>
+                    <a href="#" class="text-decoration-none">More Mobile Accessories from Apple Brand</a>
+                </div>
+                
+                <hr>
+                
+                <!-- Price -->
+                <div class="mb-3">
+                    <div class="price text-success fw-bold fs-4">$149.99</div>
+                    <div class="d-flex align-items-center">
+                        <span class="original-price">$199.99</span>
+                        <span class="discount-badge bg-success">25% off</span>
+                    </div>
+                </div>
+                
+                <!-- Color Selection -->
+                <div class="mb-4">
+                    <h6>Color Family</h6>
+                    <div class="d-flex">
+                        <div class="me-2">
+                            <img src="img/Smart Watch.jpg" 
+                                 alt="Color 1" class="thumbnail-image">
+                            <div class="text-center small">Black</div>
+                        </div>
+                        <div class="me-2">
+                            <img src="img/Smart Watch.jpg" 
+                                 alt="Color 2" class="thumbnail-image active">
+                            <div class="text-center small">Maroon</div>
+                        </div>
+                        <div class="me-2">
+                            <img src="img/Smart Watch.jpg" 
+                                 alt="Color 3" class="thumbnail-image">
+                            <div class="text-center small">Blue</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Model Selection -->
+                <div class="mb-4">
+                    <h6>Model</h6>
+                    <div class="d-flex flex-wrap">
+                        <button class="btn btn-outline-secondary btn-sm me-2 mb-2 active">EW06</button>
+                        <!-- <button class="btn btn-outline-secondary btn-sm me-2 mb-2">15 Pro Max</button>
+                        <button class="btn btn-outline-secondary btn-sm me-2 mb-2">14 Pro</button> -->
+                    </div>
+                </div>
+                
+                <!-- Quantity -->
+                <div class="mb-4">
+                    <h6>Quantity</h6>
+                    <div class="input-group quantity-selector">
+                        <button class="btn btn-outline-secondary" type="button">-</button>
+                        <input type="text" class="form-control text-center" value="1">
+                        <button class="btn btn-outline-secondary" type="button">+</button>
+                    </div>
+                </div>
+                
+                <!-- Action Buttons -->
+                <div class="d-grid gap-2 d-md-flex mb-4">
+                    <button class="btn btn-success me-md-2 px-4" data-bs-toggle="modal" href="#exampleModalToggle">
+                        <i class="fas fa-bolt me-2" ></i>Buy Now
+                    </button>
+                    <!-- <button class="btn btn-success px-4">
+                        <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                    </button> -->
+                </div>
+                
+                <!-- Delivery Options -->
+                <div class="card mb-4">
+                    <div class="card-header bg-light">
+                        <h6 class="mb-0">Delivery Options</h6>
+                    </div>
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <i class="fas fa-map-marker-alt text-primary me-2"></i>
+                            <span>Dhaka, Dhaka North, Banani Road No. 12 - 19</span>
+                            <a href="#" class="ms-2 text-decoration-none">CHANGE</a>
+                        </div>
+                        
+                        <div class="delivery-option mb-2">
+                            <div class="d-flex justify-content-between">
+                                <div>
+                                    <i class="fas fa-truck me-2 text-muted"></i>
+                                    <span>Standard Delivery</span>
+                                </div>
+                                <div>
+                                    <span>$14.99</span>
+                                </div>
+                            </div>
+                            <div class="ms-4 text-muted small">Guaranteed by 25-28 Jun</div>
+                        </div>
+                        
+                        <div class="delivery-option">
+                            <div class="d-flex justify-content-between">
+                                <div>
+                                    <i class="fas fa-money-bill-wave me-2 text-muted"></i>
+                                    <span>Cash on Delivery Available</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Return & Warranty -->
+                <div class="card mb-4">
+                    <div class="card-header bg-light">
+                        <h6 class="mb-0">Return & Warranty</h6>
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex mb-2">
+                            <i class="fas fa-undo me-3 text-muted"></i>
+                            <span>5 Days Returns</span>
+                        </div>
+                        <div class="d-flex">
+                            <i class="fas fa-shield-alt me-3 text-muted"></i>
+                            <span>Warranty not available</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Seller Info -->
+                <div class="card">
+                    <div class="card-header bg-light">
+                        <h6 class="mb-0">Sold by</h6>
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between mb-3">
+                            <div>
+                                <a href="#" class="text-decoration-none fw-bold">Western Gadgets</a>
+                            </div>
+                            <div>
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="fas fa-comment me-1"></i> Chat Now
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="row mb-3">
+                            <div class="col-4">
+                                <div class="text-muted small">Positive Seller Ratings</div>
+                                <div class="seller-rating rating-positive">84%</div>
+                            </div>
+                            <div class="col-4">
+                                <div class="text-muted small">Ship on Time</div>
+                                <div class="seller-rating">37%</div>
+                            </div>
+                            <div class="col-4">
+                                <div class="text-muted small">Chat Response Rate</div>
+                                <div class="text-muted small">Not enough data</div>
+                            </div>
+                        </div>
+
+                        <a href="index.html" class="btn btn-outline-primary btn-sm">GO TO STORE</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Simple thumbnail switcher
+        document.querySelectorAll('.thumbnail-image').forEach(thumb => {
+            thumb.addEventListener('click', function() {
+                // Remove active class from all thumbnails
+                document.querySelectorAll('.thumbnail-image').forEach(t => {
+                    t.classList.remove('active');
+                });
+                
+                // Add active class to clicked thumbnail
+                this.classList.add('active');
+                
+                // Update main image (in a real app, you'd have different images for each thumbnail)
+                const mainImg = document.querySelector('.product-image-main');
+                mainImg.src = this.src.replace('_80x80q80', '_720x720q80');
+            });
+        });
+        
+        // Quantity selector functionality
+        const quantityInput = document.querySelector('.quantity-selector input');
+        document.querySelector('.quantity-selector button:first-child').addEventListener('click', function() {
+            let value = parseInt(quantityInput.value);
+            if (value > 1) {
+                quantityInput.value = value - 1;
+            }
+        });
+        document.querySelector('.quantity-selector button:last-child').addEventListener('click', function() {
+            let value = parseInt(quantityInput.value);
+            quantityInput.value = value + 1;
+        });
+    </script>
+
+    <div class="modal fade" id="exampleModalToggle" aria-labelledby="exampleModalToggleLabel" tabindex="-1" aria-hidden="true" style="display: none;">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalToggleLabel">Login</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="loginEmail" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="loginEmail" aria-describedby="emailHelp" required>
+            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+          </div>
+          <div class="mb-3">
+            <label for="loginPassword" class="form-label">Password</label>
+            <input type="password" class="form-control" id="loginPassword" required>
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="rememberMe">
+            <label class="form-check-label" for="rememberMe">Remember me</label>
+          </div>
+          <button type="submit" class="btn btn-success w-100">Login</button>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <div class="w-100 text-center">
+          <p class="mb-1">Don't have an account? <a href="#" data-bs-toggle="modal" data-bs-target="#registerModal">Sign up</a></p>
+          <p><a href="#">Forgot password?</a></p>
+          <p><a href="buypage.html">buy</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
